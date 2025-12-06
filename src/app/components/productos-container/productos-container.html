@@ -1,0 +1,6 @@
+<h2 class="mt-4 mb-3">Gestión de productos</h2>
+
+<app-productos-lista
+  [productos]="productos"
+  (productoCreado)="agregarProducto($event)">
+</app-productos-lista>

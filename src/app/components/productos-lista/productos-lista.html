@@ -1,0 +1,32 @@
+<form (submit)="onSubmit($event, nombre, descripcion)" class="row g-3 mb-4 mt-3">
+  <div class="col-md-4">
+    <label class="form-label">Nombre del producto</label>
+    <input
+      #nombre
+      type="text"
+      class="form-control"
+      placeholder="Ej: Teclado" />
+  </div>
+
+  <div class="col-md-6">
+    <label class="form-label">Descripción</label>
+    <input
+      #descripcion
+      type="text"
+      class="form-control"
+      placeholder="Opcional" />
+  </div>
+
+  <div class="col-md-2 d-flex align-items-end">
+    <button type="submit" class="btn btn-warning w-100">
+      Agregar
+    </button>
+  </div>
+</form>
+
+<ul class="list-group mb-4">
+  <li class="list-group-item" *ngFor="let prod of productos">
+    <h5 class="mb-1">{{ prod.nombre }}</h5>
+    <p class="mb-0 text-muted">{{ prod.descripcion }}</p>
+  </li>
+</ul>
